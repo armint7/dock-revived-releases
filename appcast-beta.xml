@@ -6,8 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/armint7/dock-revived-releases</link>
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
+    <item>
+      <title>Dock Revived 0.1.0 (build 28)</title>
+      <description>Test release for Dock Revived’s in-app updater. The public version remains 0.1.</description>
+      <pubDate>Sun, 06 Dec 2026 03:33:50 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.28/Dock.Revived.0.1.0.Beta.Build.28.pkg" type="application/octet-stream" length="3090249" sparkle:edSignature="JbvmkUhuB0UTiDiTuqAgMykKC5ppCKy1i6ujmNQ0ODCt8iXJXq9nYxHaG8+XilrL/56FIRhzHk43HHjgJn8tCg==" sparkle:installationType="package"></enclosure>
+    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Z+7PdxkSVUWkVBzZpI2oYQhs17zX9BinDgpDzVbBtmAsa/nL33rGeMqzV0an08vtFt6Z3PdkCIjNDodeCLLOBQ==
-length: 656
+edSignature: /0ezpZltDSmHc72xVAyUtRhGT0HiT15YOp4xqZdfovYeVi1aGdmI2W1mpFCXbzZO7j47UjeLtGbfEi1ykuwbAg==
+length: 1518
 -->
