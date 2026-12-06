@@ -7,17 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.0 (build 28)</title>
-      <description>Test release for Dock Revived’s in-app updater. The public version remains 0.1.</description>
-      <pubDate>Sun, 06 Dec 2026 03:33:50 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
+      <title>Dock Revived 0.1.0 (build 44)</title>
+      <description>Restore Apple defaults from the access screen after a trial ends. The trial remains three days. The planned one-time price is $9.99 USD. Live checkout is unavailable while payment verification is pending.</description>
+      <pubDate>Sun, 06 Dec 2026 23:24:30 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.28/Dock.Revived.0.1.0.Beta.Build.28.pkg" type="application/octet-stream" length="3090249" sparkle:edSignature="JbvmkUhuB0UTiDiTuqAgMykKC5ppCKy1i6ujmNQ0ODCt8iXJXq9nYxHaG8+XilrL/56FIRhzHk43HHjgJn8tCg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.44/Dock.Revived.0.1.0.Beta.Build.44.pkg" type="application/octet-stream" length="7601209" sparkle:edSignature="MDPdHKZJFmhcMbBrmOKdXez0vNjjI9yfhYFLUS9hgQdbx1eOk2XzTSqLy/RDzCIlrYnhrhwCT53fe0zYjU3tCg==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /0ezpZltDSmHc72xVAyUtRhGT0HiT15YOp4xqZdfovYeVi1aGdmI2W1mpFCXbzZO7j47UjeLtGbfEi1ykuwbAg==
-length: 1518
+edSignature: zx6T1bxZTXtwNPzUApFCSJZj/yGUEPSE79NRy+i9sWztgcM1Ck0XRrll1+fkr8PFgQQKPHJq0BUdcY5uNH6oBg==
+length: 1568
 -->
