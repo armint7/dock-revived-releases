@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.0 (build 54)</title>
-      <description>Reshaped Dock icons now extend the nearby background colors into their corners, including when using dark icons.</description>
-      <pubDate>Mon, 07 Dec 2026 05:20:35 +0000</pubDate>
-      <sparkle:version>54</sparkle:version>
+      <title>Dock Revived 0.1.0</title>
+      <description>The first public release of Dock Revived for macOS 26 and later. Customize the Dock, theme your app icons, and add window previews and widgets.</description>
+      <pubDate>Mon, 07 Dec 2026 05:55:48 +0000</pubDate>
+      <sparkle:version>57</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.54/Dock.Revived.0.1.0.Beta.Build.54.pkg" type="application/octet-stream" length="7740320" sparkle:edSignature="WGu0jCboMqQvOZwzqpr+O8/Xhb4sGekd7a0EYZglB47QbNZdjckc2R+3S3NLypzpoeR3nF64Z/B/Z0o5i2maCg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0/Dock.Revived.0.1.0.pkg" type="application/octet-stream" length="7756234" sparkle:edSignature="N7DmcLwdjU+gPavQXtKB4vG15H8ZXwnGFJLHQWH9OgpBSuOoFDEwMg05UTb++OWWctHjkhb8K7snHeRYVxc+Dg==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hr3He1AJYLAccX9yM9K5CfwZR7SzUGDT/wNX0bFsH4stQ2gN5B3T2gfFzWboVKVYUfNhKrK4puCjeAkeB9D1AQ==
-length: 1476
+edSignature: HVlMLLpBble2yxarblSTPr8LZb7sbCqOddsMjOJZdkgKNNJP87UY/MUW7G5upvUFgSJnCG/Ow48/W5lcIICtBA==
+length: 1468
 -->
