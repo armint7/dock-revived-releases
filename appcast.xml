@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.1</title>
-      <description>Dock Appearance now offers a Grant Accessibility button for background tint. It uses the same macOS permission flow as Window Previews.</description>
-      <pubDate>Mon, 07 Dec 2026 06:09:36 +0000</pubDate>
-      <sparkle:version>58</sparkle:version>
-      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.2</title>
+      <description>Dock Appearance now shows a clear Grant Access panel when background tint is enabled and Accessibility is missing. Tint remains previewable without access, and other supported Dock changes can still be applied.</description>
+      <pubDate>Mon, 07 Dec 2026 06:41:34 +0000</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.1/Dock.Revived.0.1.1.pkg" type="application/octet-stream" length="7765782" sparkle:edSignature="jMuyoJIWk0A6Vj9L7SAjFljUBXrtsUaqfCoF7XUAPrdxTfsjfRoIKNa4LH+CGPSDf/iEFxmK4g/8YGbKVH93Dw==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.2/Dock.Revived.0.1.2.pkg" type="application/octet-stream" length="7819442" sparkle:edSignature="p2rNzhlWDSdRzmBQIGoVVMGVJEo/Vu+Jm9j0iVyx75VkVTdjXmgshtXyrj6nDjbWfeo5fI1ql3F2ALDtkONDCA==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7wrpyLxcZjC7iDzp3xC/tWDveCBCC+rkCnhD/uanVaNJzjmz6yAUYekGpODs29yDqyA3xYURtWqxrq9sIWdJCw==
-length: 1460
+edSignature: dYLcD58Zqdzr9kSb7JehuDFp43I9t3nh1HcDE/XCoWgXVkZZ1m3LvQxbhewEq3V3J/Ww3Q6KYGIBNmNAtE88CQ==
+length: 1535
 -->
