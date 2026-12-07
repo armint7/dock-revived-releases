@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.3</title>
-      <description>Dock Appearance and Window Previews share Accessibility status. Background Tint keeps its selected color and opacity when access changes and still requires Apply.</description>
-      <pubDate>Mon, 07 Dec 2026 06:50:36 +0000</pubDate>
-      <sparkle:version>63</sparkle:version>
-      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.4</title>
+      <description>Dock Appearance, Dock Icons, and Dock Widgets now share the applied Dock preview baseline. This release also improves the Background Image controls, widget switch alignment, icon tooltips, and permission messages.</description>
+      <pubDate>Mon, 07 Dec 2026 13:02:02 +0000</pubDate>
+      <sparkle:version>64</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.3/Dock.Revived.0.1.3.pkg" type="application/octet-stream" length="7829731" sparkle:edSignature="DDaAF9Nif0G6fbpKDZ5bU1AHPjI/8OFrU+Y6WDaHfb8Azw5f8zl2NsHhGNq+3ozWwvpmes6hj2J13buf5dJ+CQ==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.4/Dock.Revived.0.1.4.pkg" type="application/octet-stream" length="7898712" sparkle:edSignature="BW/GGom8XP2jZeV18QmUqh9f+4YqnDqwPxhupXLAKomBI3p+d8tx8uJ1SaukyIVeWWm01jCmZr4LSSsmOr+BBQ==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FX8E1s3n4Ckdd9N9/2J8jqhYi8dAWbdJI+CS4B+ktpYeNMQteYnVh6O86iwQS/w9etJS3tuUuWAsj/2f5GFuDA==
-length: 1487
+edSignature: 7Ty9b/Suc9THRU0mKE6P2HztI18xt1z9KAfn8bFnfTRyaEuvDSdJVWurmVxHF5dlAEm/SZTJhQ8MxX7zPa1lAg==
+length: 1538
 -->
