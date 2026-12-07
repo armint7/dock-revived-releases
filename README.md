@@ -3,3 +3,9 @@
 Dock Revived customizes your macOS Dock and adds app icon themes, window previews, and widgets.
 
 [Download Dock Revived 0.1.0](https://github.com/armint7/dock-revived-releases/releases/latest) for macOS 26 or later. Existing installations can get the release from **About → Check for Updates**.
+
+## Dock tint permissions
+
+Background tint uses macOS Accessibility access to track the Dock’s position and size. Grant access in **System Settings → Privacy & Security → Device Control and Data Access**. On some macOS versions this pane is called **Accessibility**. Add **Dock Revived.app** from **Applications**, turn it on, then apply the tint again.
+
+If the switch is already on and Dock Revived still asks after an update, remove the old entry and add the copy in Applications again. Standard Dock settings such as icon size and position work without this permission.
