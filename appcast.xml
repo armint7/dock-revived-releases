@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.4</title>
-      <description>Dock Appearance, Dock Icons, and Dock Widgets now share the applied Dock preview baseline. This release also improves the Background Image controls, widget switch alignment, icon tooltips, and permission messages.</description>
-      <pubDate>Mon, 07 Dec 2026 13:02:02 +0000</pubDate>
-      <sparkle:version>64</sparkle:version>
-      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.5</title>
+      <description>Dock Revived now restores your saved Dock appearance after login. The menu bar icon lets you open or quit the app. The universal installer is signed with Apple Developer ID and notarized by Apple.</description>
+      <pubDate>Mon, 07 Dec 2026 13:41:53 +0000</pubDate>
+      <sparkle:version>67</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.4/Dock.Revived.0.1.4.pkg" type="application/octet-stream" length="7898712" sparkle:edSignature="BW/GGom8XP2jZeV18QmUqh9f+4YqnDqwPxhupXLAKomBI3p+d8tx8uJ1SaukyIVeWWm01jCmZr4LSSsmOr+BBQ==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.5/Dock.Revived.0.1.5.pkg" type="application/octet-stream" length="8042436" sparkle:edSignature="UP1PPAYHSIc7ST0ZUBxm7kZn1TtOwEMKcve4Zhf9ZA4BDNqcPMMz2Y581JkDI6QjRrFFe4mRsRSNRcPKsgwXDg==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7Ty9b/Suc9THRU0mKE6P2HztI18xt1z9KAfn8bFnfTRyaEuvDSdJVWurmVxHF5dlAEm/SZTJhQ8MxX7zPa1lAg==
-length: 1538
+edSignature: fvCUa8/rYNuB8Cd8ca4olOhZa9tvQqLDLmFlZkT0IHyjYv7QAlH3TiglW56kxu7+F86m2Gu8u/4ADaYmP5TfAg==
+length: 1521
 -->
