@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Dock Revived Updates</title>
+    <link>https://github.com/armint7/dock-revived-releases</link>
+    <description>Signed Dock Revived installers</description>
+    <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
+    <item>
+      <title>Dock Revived 0.1.0</title>
+      <description>The first public release of Dock Revived for macOS 26 and later. Customize the Dock, theme your app icons, and add window previews and widgets.</description>
+      <pubDate>Mon, 07 Dec 2026 05:55:48 +0000</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0/Dock.Revived.0.1.0.pkg" type="application/octet-stream" length="7756234" sparkle:edSignature="N7DmcLwdjU+gPavQXtKB4vG15H8ZXwnGFJLHQWH9OgpBSuOoFDEwMg05UTb++OWWctHjkhb8K7snHeRYVxc+Dg==" sparkle:installationType="package"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: HVlMLLpBble2yxarblSTPr8LZb7sbCqOddsMjOJZdkgKNNJP87UY/MUW7G5upvUFgSJnCG/Ow48/W5lcIICtBA==
+length: 1468
+-->
