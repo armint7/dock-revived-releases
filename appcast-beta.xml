@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.0 (build 53)</title>
-      <description>Build 53 fixes stale white thumbnails in Dock Icons → Shape &amp; Color when macOS is using dark icons.</description>
-      <pubDate>Mon, 07 Dec 2026 01:46:43 +0000</pubDate>
-      <sparkle:version>53</sparkle:version>
+      <title>Dock Revived 0.1.0 (build 54)</title>
+      <description>Reshaped Dock icons now extend the nearby background colors into their corners, including when using dark icons.</description>
+      <pubDate>Mon, 07 Dec 2026 05:20:35 +0000</pubDate>
+      <sparkle:version>54</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.53/Dock.Revived.0.1.0.Beta.Build.53.pkg" type="application/octet-stream" length="7735429" sparkle:edSignature="0uMIVqRwKd7OWYp7Z3bmPmn0IwjwKxvsNeETL3c0g9ryVI1WgDI2krsWRRfSvx+1vvUumdgDqWhPIIU9++EeDg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.54/Dock.Revived.0.1.0.Beta.Build.54.pkg" type="application/octet-stream" length="7740320" sparkle:edSignature="WGu0jCboMqQvOZwzqpr+O8/Xhb4sGekd7a0EYZglB47QbNZdjckc2R+3S3NLypzpoeR3nF64Z/B/Z0o5i2maCg==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: b/hNgAyJi3Nm2FUEWQe/0eEnBo3/LR53yqZEE1oiwLiwrlsz5P1YStN5dl55Hx/B4YANkjDaveRoIXo1oBJHDQ==
-length: 1469
+edSignature: hr3He1AJYLAccX9yM9K5CfwZR7SzUGDT/wNX0bFsH4stQ2gN5B3T2gfFzWboVKVYUfNhKrK4puCjeAkeB9D1AQ==
+length: 1476
 -->
