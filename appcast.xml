@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.6</title>
-      <description>Updated the support, bug report, and feature request links to info@a2t.dev. The License card now shows recovery guidance for an active Pro license.</description>
-      <pubDate>Mon, 07 Dec 2026 18:43:54 +0000</pubDate>
-      <sparkle:version>69</sparkle:version>
-      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.7</title>
+      <description>Added classic Analog Clock and Calendar tiles to Dock Widgets. The Calendar tile shows today’s date and opens macOS Calendar. Clarified SIP availability and moved exact macOS build details into Advanced customization compatibility.</description>
+      <pubDate>Mon, 07 Dec 2026 19:03:09 +0000</pubDate>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.6/Dock.Revived.0.1.6.pkg" type="application/octet-stream" length="8230035" sparkle:edSignature="MzOC2z0HqQqQ9cUUHUwirud6gr4td3rsyJ44/NgWj4UCbQgb9Yp4vfxZGCP1hhBck403AerDLhL35CGvEULWBg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.7/Dock.Revived.0.1.7.pkg" type="application/octet-stream" length="10829096" sparkle:edSignature="ijiw0SyULBd9Vx9c7+FBDmRJCa/EO6DkjXbdoOkS1kbLvWMm0fVkmDbTiDbRiDflEzyGVmPPIyo6ywJYV7vLBA==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: utvFeJ8s0DQUg7rFqGakP+esX+PdiHKBT7luBULzepKqyq6o0Yd7ADmGpJJ7acOxxWcqjPjjf2C6qtuMncmRDQ==
-length: 1472
+edSignature: Pyok62XN8PawwMhV470IJ+kufTUnlWvkZ1tbBEEDMIRvjMAx/OrXC5l02r1qJniNyRVNocCahkZHl8xqWUXTAA==
+length: 1559
 -->
