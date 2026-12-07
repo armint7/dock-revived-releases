@@ -7,18 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.8</title>
-      <description>Background tint, tint restoration at login, and standard Dock settings are available when a macOS build cannot run native themes.
-
-Dock Revived now checks for updates while the app runs in the background and shows an update indicator in the menu bar when a release is available.</description>
-      <pubDate>Mon, 07 Dec 2026 19:21:38 +0000</pubDate>
-      <sparkle:version>72</sparkle:version>
-      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.9</title>
+      <description>Dock Revived checks Dock and Finder compatibility separately on your Mac. An OS update can keep advanced effects available when the relevant system executable matches a tested version. Background tint and standard settings remain available on supported Macs.</description>
+      <pubDate>Mon, 07 Dec 2026 19:31:05 +0000</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.8/Dock.Revived.0.1.8.pkg" type="application/octet-stream" length="10835824" sparkle:edSignature="mCildKAVCVx2kARP7KaBJnXzHwavFClKDQvSPoDsonYJhMxiv9PNJ8MTlCJkHZ/PM17Pl72HWRdgYGRyqysXAw==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.9/Dock.Revived.0.1.9.pkg" type="application/octet-stream" length="10849325" sparkle:edSignature="z98H2jMvekZd8bGK1Ar0BjWgxbUTVYaSrZHVOdtSZ7VqIS2csGcnt8tzFvhy7OV9DvgKZSDPvocbmGZnbX3hAg==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D3oLQgj/vlxfab84LS9M2tTk2jx/1cdTjYPXWL7J06wU5qxn5eEEP/8mlzqBmZRXYa7lyGygWUDVjh8l4zN6DA==
-length: 1604
+edSignature: ZTVnqnj+AfzVwL764UadELrViyb6Z8J2DlnT8G7c43bOMnBw12AxVZxvY/bkSIHlERTemoo5ORfGDCRC0XoCAw==
+length: 1584
 -->
