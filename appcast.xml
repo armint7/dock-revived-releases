@@ -7,16 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.7</title>
-      <description>Added classic Analog Clock and Calendar tiles to Dock Widgets. The Calendar tile shows today’s date and opens macOS Calendar. Clarified SIP availability and moved exact macOS build details into Advanced customization compatibility.</description>
-      <pubDate>Mon, 07 Dec 2026 19:03:09 +0000</pubDate>
-      <sparkle:version>70</sparkle:version>
-      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.8</title>
+      <description>Background tint, tint restoration at login, and standard Dock settings are available when a macOS build cannot run native themes.
+
+Dock Revived now checks for updates while the app runs in the background and shows an update indicator in the menu bar when a release is available.</description>
+      <pubDate>Mon, 07 Dec 2026 19:21:38 +0000</pubDate>
+      <sparkle:version>72</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.7/Dock.Revived.0.1.7.pkg" type="application/octet-stream" length="10829096" sparkle:edSignature="ijiw0SyULBd9Vx9c7+FBDmRJCa/EO6DkjXbdoOkS1kbLvWMm0fVkmDbTiDbRiDflEzyGVmPPIyo6ywJYV7vLBA==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.8/Dock.Revived.0.1.8.pkg" type="application/octet-stream" length="10835824" sparkle:edSignature="mCildKAVCVx2kARP7KaBJnXzHwavFClKDQvSPoDsonYJhMxiv9PNJ8MTlCJkHZ/PM17Pl72HWRdgYGRyqysXAw==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Pyok62XN8PawwMhV470IJ+kufTUnlWvkZ1tbBEEDMIRvjMAx/OrXC5l02r1qJniNyRVNocCahkZHl8xqWUXTAA==
-length: 1559
+edSignature: D3oLQgj/vlxfab84LS9M2tTk2jx/1cdTjYPXWL7J06wU5qxn5eEEP/8mlzqBmZRXYa7lyGygWUDVjh8l4zN6DA==
+length: 1604
 -->
