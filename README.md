@@ -2,7 +2,7 @@
 
 Dock Revived customizes your macOS Dock and adds app icon themes, window previews, and widgets.
 
-[Download Dock Revived 0.1.5](https://github.com/armint7/dock-revived-releases/releases/latest) for macOS 26 or later. The installer is signed with Apple Developer ID and notarized by Apple. Existing installations can get the release from **About → Check for Updates**.
+[Download Dock Revived 0.1.6](https://github.com/armint7/dock-revived-releases/releases/latest) for macOS 26 or later. The installer is signed with Apple Developer ID and notarized by Apple. Existing installations can get the release from **About → Check for Updates**.
 
 ## Dock tint permissions
 
