@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.0 (build 51)</title>
-      <description>The Dock preview follows the current full or empty Trash state and uses its matching artwork. App Icons marks the active Trash state.</description>
-      <pubDate>Mon, 07 Dec 2026 01:02:07 +0000</pubDate>
-      <sparkle:version>51</sparkle:version>
+      <title>Dock Revived 0.1.0 (build 52)</title>
+      <description>Fixes the Trash preview showing a black icon when the Dock uses the default white icon in Dark Mode.</description>
+      <pubDate>Mon, 07 Dec 2026 01:15:33 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.51/Dock.Revived.0.1.0.Beta.Build.51.pkg" type="application/octet-stream" length="7732441" sparkle:edSignature="PMITvLBOtO/ECCOKasqpEQdtdVgBTR3J3VhWeSkmhrNdkd7jKXgZR7wv9dpYi4NVqKKukkHRWkzlSklzBkwzAw==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.52/Dock.Revived.0.1.0.Beta.Build.52.pkg" type="application/octet-stream" length="7732033" sparkle:edSignature="TV7mZdFf2eSXXV52JXkDrWobqDuDXueMbN69zCXVpEEtIOsd7QwfPFEvobQNm10tCxbv97q4hmNtITNRu2bBBg==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fFxdCIjng8XQLhKoFKWd0hsPQqrF9YIQgS1+iH9AhNNFe+ecCf+dmTw+Ws2xxPB0SdnTZjtj+mxLiLloGvogDA==
-length: 1497
+edSignature: u+p8HsHSHj2BwaHB1FsSXRwouFliHSRTDC65tFTANYcpzx9Thd/pRVHHOwV9WjsNY13oQPs+vxpm/5tkyT3vCg==
+length: 1464
 -->
