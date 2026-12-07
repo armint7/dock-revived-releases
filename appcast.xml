@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.0</title>
-      <description>The first public release of Dock Revived for macOS 26 and later. Customize the Dock, theme your app icons, and add window previews and widgets.</description>
-      <pubDate>Mon, 07 Dec 2026 05:55:48 +0000</pubDate>
-      <sparkle:version>57</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.1</title>
+      <description>Dock Appearance now offers a Grant Accessibility button for background tint. It uses the same macOS permission flow as Window Previews.</description>
+      <pubDate>Mon, 07 Dec 2026 06:09:36 +0000</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0/Dock.Revived.0.1.0.pkg" type="application/octet-stream" length="7756234" sparkle:edSignature="N7DmcLwdjU+gPavQXtKB4vG15H8ZXwnGFJLHQWH9OgpBSuOoFDEwMg05UTb++OWWctHjkhb8K7snHeRYVxc+Dg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.1/Dock.Revived.0.1.1.pkg" type="application/octet-stream" length="7765782" sparkle:edSignature="jMuyoJIWk0A6Vj9L7SAjFljUBXrtsUaqfCoF7XUAPrdxTfsjfRoIKNa4LH+CGPSDf/iEFxmK4g/8YGbKVH93Dw==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HVlMLLpBble2yxarblSTPr8LZb7sbCqOddsMjOJZdkgKNNJP87UY/MUW7G5upvUFgSJnCG/Ow48/W5lcIICtBA==
-length: 1468
+edSignature: 7wrpyLxcZjC7iDzp3xC/tWDveCBCC+rkCnhD/uanVaNJzjmz6yAUYekGpODs29yDqyA3xYURtWqxrq9sIWdJCw==
+length: 1460
 -->
