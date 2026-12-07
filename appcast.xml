@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.9</title>
-      <description>Dock Revived checks Dock and Finder compatibility separately on your Mac. An OS update can keep advanced effects available when the relevant system executable matches a tested version. Background tint and standard settings remain available on supported Macs.</description>
-      <pubDate>Mon, 07 Dec 2026 19:31:05 +0000</pubDate>
-      <sparkle:version>73</sparkle:version>
-      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.10</title>
+      <description>Build 74 adds separate Dock and Finder compatibility results in Settings. macOS 27.0.1 (26A434) fingerprints are recorded as observed. Advanced effects on that build remain pending live validation.</description>
+      <pubDate>Mon, 07 Dec 2026 19:57:29 +0000</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.9/Dock.Revived.0.1.9.pkg" type="application/octet-stream" length="10849325" sparkle:edSignature="z98H2jMvekZd8bGK1Ar0BjWgxbUTVYaSrZHVOdtSZ7VqIS2csGcnt8tzFvhy7OV9DvgKZSDPvocbmGZnbX3hAg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.10/Dock.Revived.0.1.10.pkg" type="application/octet-stream" length="10882299" sparkle:edSignature="gF9YIlP8p1t2Dvtc29QeBTwpkqfELxbFUe9M8hINufnlTck86/Mo2vAsysgzHxpV/Radj3ZZ46t2XkW4yTljBw==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZTVnqnj+AfzVwL764UadELrViyb6Z8J2DlnT8G7c43bOMnBw12AxVZxvY/bkSIHlERTemoo5ORfGDCRC0XoCAw==
-length: 1584
+edSignature: uU3Fw0NLNnfyNdCPEluUv7z+C5Dk9IGy1c79FkAlkU/07NNAWJ/jMUFVRx0hexf5m3HwRn1upU7nWi30bWhgCw==
+length: 1527
 -->
