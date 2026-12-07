@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.0 (build 50)</title>
-      <description>Customize eligible apps in Applications subfolders with administrator approval. Access refreshes while the window is open. When access ends, Dock Revived restores tracked icon and preference changes.</description>
-      <pubDate>Mon, 07 Dec 2026 00:43:50 +0000</pubDate>
-      <sparkle:version>50</sparkle:version>
+      <title>Dock Revived 0.1.0 (build 51)</title>
+      <description>The Dock preview follows the current full or empty Trash state and uses its matching artwork. App Icons marks the active Trash state.</description>
+      <pubDate>Mon, 07 Dec 2026 01:02:07 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.50/Dock.Revived.0.1.0.Beta.Build.50.pkg" type="application/octet-stream" length="7720899" sparkle:edSignature="QfNMYjULxCWja2DlJwD5z4xkno1wZuO8WcHakQud1tA/fEd2+FOG14xnBYZGjzsw6W2I0unq1bKjPw88r3NpAg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.51/Dock.Revived.0.1.0.Beta.Build.51.pkg" type="application/octet-stream" length="7732441" sparkle:edSignature="PMITvLBOtO/ECCOKasqpEQdtdVgBTR3J3VhWeSkmhrNdkd7jKXgZR7wv9dpYi4NVqKKukkHRWkzlSklzBkwzAw==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ePgV6s/h/MSys1bfLCUS5UI+ZTOesiz9uXlReqMbhKG5+nDb0BuxKnhF0YFmlXFIFMSiWqsVsLmL/YYQoNBnBg==
-length: 1563
+edSignature: fFxdCIjng8XQLhKoFKWd0hsPQqrF9YIQgS1+iH9AhNNFe+ecCf+dmTw+Ws2xxPB0SdnTZjtj+mxLiLloGvogDA==
+length: 1497
 -->
