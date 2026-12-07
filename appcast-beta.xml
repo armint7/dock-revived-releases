@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.0 (build 45)</title>
-      <description>With SIP on, protected features show a clear lock message and App Icons opens to writable apps. Apply to All Apps asks for confirmation before reopening apps. Writable icons can be applied directly.</description>
-      <pubDate>Sun, 06 Dec 2026 23:39:19 +0000</pubDate>
-      <sparkle:version>45</sparkle:version>
+      <title>Dock Revived 0.1.0 (build 49)</title>
+      <description>Explore contextual Dock appearance and icon previews with SIP enabled. App Icons remembers your filter and supports administrator approval for eligible apps. Includes clearer licensing and permission descriptions.</description>
+      <pubDate>Mon, 07 Dec 2026 00:20:26 +0000</pubDate>
+      <sparkle:version>49</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.45/Dock.Revived.0.1.0.Beta.Build.45.pkg" type="application/octet-stream" length="7641248" sparkle:edSignature="ilUKIN6VJbm5rpUYO7IWdzt4ZkGOMP9KgpKhx9LOediEOV75+c8JjrzJfdPejECFKIiqVYdIWiipdqxV2qjhCg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.0-beta-build.49/Dock.Revived.0.1.0.Beta.Build.49.pkg" type="application/octet-stream" length="7699527" sparkle:edSignature="ktRdMnF1bkyvMQsV1A7pKbkDLyOD7uN6SSPDw878PiCPmLAeTs8Nny+HRUtxySsP0+Di3OnrHJTr4mJUWNB1AA==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lCR+yq9b/pkfoIlx0Ob+BMvGWI6TEpOOfbphMHm7ATp57e09Udr7HXqh6UYq+y3alrQ4ViQcIY3CNvItP0WqAA==
-length: 1562
+edSignature: XY44tBeXuZmmgeDMCevp30A6H9I3pS0yFyBc1+zSbwNpoOJHwS839PS5rtAC9aZVe1z8ZsZNHqZTKeFOmQWaCA==
+length: 1577
 -->
