@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.13</title>
-      <description>Icon shapes and color effects now reach every pinned app as soon as you apply them, including apps you haven't opened yet. Before, on faster Macs such as the M4, only apps opened afterwards picked up the new icons. The Dock border now follows the edge of the glass and is no longer hidden under it.</description>
-      <pubDate>Tue, 08 Dec 2026 01:00:25 +0000</pubDate>
-      <sparkle:version>80</sparkle:version>
-      <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.13/Dock.Revived.0.1.13.pkg" type="application/octet-stream" length="10913536" sparkle:edSignature="CyO1his+21n6IALVWNUCNCW/oobPM7dtrxsYk7LrTotRfD/PZ0QV4f+7IvU6o8C/c3OJwl6pce+sEaPueZi8AA==" sparkle:installationType="package"></enclosure>
+      <title>Dock Revived 1.0.0</title>
+      <description>Dock Revived 1.0 is the first public release. It requires macOS 27 or later. Icon shapes and color effects reach every pinned app as soon as you apply them, and the Dock border follows the edge of the glass.</description>
+      <pubDate>Tue, 08 Dec 2026 01:37:23 +0000</pubDate>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v1.0.0/Dock.Revived.1.0.0.pkg" type="application/octet-stream" length="10996921" sparkle:edSignature="nHZwz1QAEM6P4iejgnECWAsvoJIhYM9vgm0v2lg68xoRxZeUdZKdlFJ9eM9fw2yNdNAm1fuY+uygwqNWZaBMDg==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Vxk9T8gbViAcUpua5D+JE1s4xGKiz0nzlgU7XjcBLMVyMf+pKvMQAPBGJ0WdqtGHH46Pfnh9aiRMglB77/j6BA==
-length: 1628
+edSignature: /OiMX5r4D3YO/f/tkip+v2d09g4DwlryVbZqpv0Q0UDTWX04kB8DhSftFyIFwu7I92mYJBrh6NGJ1expGMeLAA==
+length: 1533
 -->
