@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Signed Dock Revived installers</description>
     <sparkle:bundleIdentifier>local.radius-control</sparkle:bundleIdentifier>
     <item>
-      <title>Dock Revived 0.1.12</title>
-      <description>Fixes icon shapes and color effects only reaching apps opened after applying, on some Macs. Dock Revived now patches the Dock the moment it launches, so pinned and already-running apps pick up the new icons too.</description>
-      <pubDate>Mon, 07 Dec 2026 23:29:23 +0000</pubDate>
-      <sparkle:version>78</sparkle:version>
-      <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+      <title>Dock Revived 0.1.13</title>
+      <description>Icon shapes and color effects now reach every pinned app as soon as you apply them, including apps you haven't opened yet. Before, on faster Macs such as the M4, only apps opened afterwards picked up the new icons. The Dock border now follows the edge of the glass and is no longer hidden under it.</description>
+      <pubDate>Tue, 08 Dec 2026 01:00:25 +0000</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.12/Dock.Revived.0.1.12.pkg" type="application/octet-stream" length="10910914" sparkle:edSignature="YzJFFHCAgCBx4CDAH5joz+yF9zn2/xLYKa3Ci7OnrNajL1N+tKilSmjEtti1CSfQPSBKdFlWpPht6vYKnjA8Dg==" sparkle:installationType="package"></enclosure>
+      <enclosure url="https://github.com/armint7/dock-revived-releases/releases/download/v0.1.13/Dock.Revived.0.1.13.pkg" type="application/octet-stream" length="10913536" sparkle:edSignature="CyO1his+21n6IALVWNUCNCW/oobPM7dtrxsYk7LrTotRfD/PZ0QV4f+7IvU6o8C/c3OJwl6pce+sEaPueZi8AA==" sparkle:installationType="package"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: y5YmsmOCu15GDXCPJ6xCy3qyIDT8MnQBVDzcPcNKO06Mi4o6kqoETKoVbJJd4Qfstt6JlGmeL99vg+9831VyCQ==
-length: 1541
+edSignature: Vxk9T8gbViAcUpua5D+JE1s4xGKiz0nzlgU7XjcBLMVyMf+pKvMQAPBGJ0WdqtGHH46Pfnh9aiRMglB77/j6BA==
+length: 1628
 -->
